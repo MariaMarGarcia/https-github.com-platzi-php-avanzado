@@ -1,18 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre mi</title>
-</head>
-<body>
-    <ul>
-        <li><a href="/">Inicio</a></li>
-        <li><a href="/post.php">Post</a></li>
-        <li><a href="/about.php">Sobre mi</a></li>
-        <li><a href="/links.php">Proyectos</a></li>
-    </ul>
+<?php
 
-    <h1>Sobre mi</h1>
-</body>
-</html>
+$title = 'Sobre mí';
+
+require __DIR__ . '/resources/about.template.php';
