@@ -9,7 +9,7 @@
 </head>
 <body>
     <div class="mb-8">
-        <?php require __DIR__ . '/navbar.php'; ?>
+        <?php require resource_path('partials/navbar.php'); ?>
     </div>
 
     <div class="container mx-auto p-4">
