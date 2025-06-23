@@ -20,3 +20,4 @@ $router->delete('/links/delete', [LinkController::class, 'destroy'], Authenticat
 
 $router->get('/login',  [AuthController::class, 'login']);
 $router->post('/login', [AuthController::class, 'authenticate']);
+$router->post('/logout', [AuthController::class, 'logout'], Authenticated::class);
