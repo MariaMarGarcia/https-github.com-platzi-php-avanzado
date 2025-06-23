@@ -55,6 +55,12 @@ class Validator
 
     protected function redirectIfFailed(): void
     {
+        $session = new SessionManager();
+        $session->setFlash('errors', $this->errors);
+
+        // var_dump($_SESSION); 
+        // die();
+
         back();
     }
 
