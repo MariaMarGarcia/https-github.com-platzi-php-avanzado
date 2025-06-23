@@ -2,7 +2,7 @@
 
 namespace Framework\Middleware;
 
-class Authenticated implements MiddlewareInteface
+class Authenticated implements MiddlewareInterface
 {
     public function handle(): void
     {

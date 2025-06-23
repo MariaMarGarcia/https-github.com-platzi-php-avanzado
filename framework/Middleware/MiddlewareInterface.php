@@ -2,7 +2,7 @@
 
 namespace Framework\Middleware;
 
-interface MiddlewareInteface
+interface MiddlewareInterface
 {
     public function handle(): void;
 }
