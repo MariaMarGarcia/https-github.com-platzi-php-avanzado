@@ -38,7 +38,7 @@ class LinkController
             ]
         );
 
-        redirect('/links');
+        redirect('/links/create', 'Proyecto registrado correctamente.');
     }
 
     public function edit()
@@ -73,7 +73,7 @@ class LinkController
             ]
         );
 
-        redirect('/links');
+        redirect('/links/edit?id=' . $link['id'], 'Proyecto actualizado correctamente.');
     }
 
     public function destroy()
